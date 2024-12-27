@@ -63,23 +63,3 @@ python main.py --input sample.txt --output result.txt
 • Inspiration from Python Documentation: 
 
 ![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
-
-### **Should You Use MediaWiki for Your GitHub Wiki?**
-
-For GitHub Wikis, **Markdown** is the most common and recommended choice because it’s **natively supported** by GitHub and is simple to use for most documentation needs. However, if you specifically need **MediaWiki**, you could still use it, but it would require extra effort, like setting up a MediaWiki engine to render the content.
-
-![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
-
-### **Unique Things You Can Add to Your Wiki:**
-
-- **Badges**: Add project status badges (e.g., build status, license type) using Markdown. Example:
-  ```markdown
-  ![Build Status](https://img.shields.io/travis/your-username/my-project.svg) 
-
-- **Interactive Examples**: Add code snippets that users can copy and paste. Include outputs or expected results where necessary.
-
-- **GIFs**: Demonstrate usage with animated images or GIFs that show the functionality.
-
-- **Links to Other Documentation**: Link to external resources or other documentation files you have on your repo.
-
-- **FAQ Section**: Add a section for common questions or issues that contributors might face.
